@@ -29,12 +29,12 @@ This build is signed with a different key and cannot be installed over the origi
 
 ## Key Features
 
-- **Automatic capture:** With watching enabled, a standard screenshot in a protected app is saved automatically.
-- **Delayed capture:** A five-second delay provides time to switch to the target app.
-- **Screen recording:** Available on Android 14 and later, up to two minutes, with in-app playback.
-- **Storage options:** Save to the system gallery or to app-private storage inaccessible to other apps.
-- **Privacy:** No accounts or analytics; notifications never contain capture images, and the app window is screenshot-protected by default.
-- **Theming:** Material 3 light, dark, and wallpaper-based themes.
+- **Automatic capture**: With watching enabled, a standard screenshot in a protected app is saved automatically.
+- **Delayed capture**: A five-second delay provides time to switch to the target app.
+- **Screen recording**: Available on Android 14 and later, up to two minutes, with in-app playback.
+- **Storage options**: Save to the system gallery or to app-private storage inaccessible to other apps.
+- **Privacy**: No accounts or analytics; notifications never contain capture images, and the app window is screenshot-protected by default.
+- **Theming**: Material 3 light, dark, and wallpaper-based themes.
 
 ---
 
@@ -75,7 +75,7 @@ This build is signed with a different key and cannot be installed over the origi
 
 The app explains the same flow in **How it works**.
 
-**With Shizuku instead:** choose **Settings → How Secure Snap gets access → Shizuku**, start Shizuku, then tap **Allow** in Secure Snap. The app picks Shizuku by itself when it is already installed. The same place has **Stop the helper** and **Stop Shizuku**; stopping Shizuku also stops it for other apps.
+**With Shizuku instead**: choose **Settings → How Secure Snap gets access → Shizuku**, start Shizuku, then tap **Allow** in Secure Snap. The app picks Shizuku by itself when it is already installed. The same place has **Stop the helper** and **Stop Shizuku**; stopping Shizuku also stops it for other apps.
 
 ## Captures and storage
 

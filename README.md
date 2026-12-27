@@ -11,7 +11,7 @@
 [![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
 [![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
 
-版本 v0.2.0-zh · 简体中文汉化
+版本 v0.2.0-zh · 简体中文 365 条已汉化
 
 [下载中文版 APK](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk) · [English](README.en.md) · [原项目](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
 
@@ -31,12 +31,12 @@ Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护�
 
 ## 主要特性
 
-- **自动截取：**启用监听后，在受保护应用中以常规方式截图，画面将自动保存。
-- **延时截取：**提供 5 秒延时，便于切换至目标应用。
-- **屏幕录制：**支持安卓 14 及以上版本，最长录制 2 分钟，可在应用内播放。
-- **存储方式：**可保存至系统相册，或保存至应用私有存储，避免其他应用读取。
-- **隐私保护：**无账户、无数据统计，通知不包含截图内容；应用自身窗口默认启用防截图保护。
-- **界面主题：**支持 Material 3 浅色、深色及壁纸取色主题。
+- **自动截取**：启用监听后，在受保护应用中以常规方式截图，画面将自动保存。
+- **延时截取**：提供 5 秒延时，便于切换至目标应用。
+- **屏幕录制**：支持安卓 14 及以上版本，最长录制 2 分钟，可在应用内播放。
+- **存储方式**：可保存至系统相册，或保存至应用私有存储，避免其他应用读取。
+- **隐私保护**：无账户、无数据统计，通知不包含截图内容；应用自身窗口默认启用防截图保护。
+- **界面主题**：支持 Material 3 浅色、深色及壁纸取色主题。
 
 ---
 
@@ -77,7 +77,7 @@ Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护�
 
 应用内的**使用方法**里也有同样的流程说明。
 
-**改用 Shizuku：**选择「设置 → Secure Snap 如何获得权限 → Shizuku」，启动 Shizuku，然后在 Secure Snap 中点按**允许**。如果手机上已经装有 Shizuku，应用会自动选择它。同一位置还有**停止助手**和**停止 Shizuku**；停止 Shizuku 也会让其他应用无法继续使用它。
+**改用 Shizuku**：选择「设置 → Secure Snap 如何获得权限 → Shizuku」，启动 Shizuku，然后在 Secure Snap 中点按**允许**。如果手机上已经装有 Shizuku，应用会自动选择它。同一位置还有**停止助手**和**停止 Shizuku**；停止 Shizuku 也会让其他应用无法继续使用它。
 
 ## 截图与存储
 
