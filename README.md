@@ -6,7 +6,7 @@
 
 **Secure Snap**
 
-简体中文汉化版
+汉化版
 
 [![版本](https://img.shields.io/badge/release-v0.2.0--zh-1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
 [![许可证](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
