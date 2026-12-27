@@ -6,10 +6,10 @@
 
 **Simplified Chinese Localization**
 
-[![Release](https://img.shields.io/badge/release-v0.2.0--zh-1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-14%2B-3DDC84)](#compatibility)
-[![Chinese](https://img.shields.io/badge/Chinese-365%20strings-red)](#features)
+[![Android](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#compatibility)
+
+Version v0.2.0-zh · 365 strings in Simplified Chinese
 
 [Download Chinese APK](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk) · [简体中文](README.md) · [Original Project](https://github.com/sazenlabs/secure-snap) · [Issues](https://github.com/jiufang0219/secure-snap-Chinese/issues)
 
