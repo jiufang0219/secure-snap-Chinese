@@ -11,7 +11,7 @@
 [![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
 [![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
 
-版本 v0.2.0-zh · 简体中文 365 条已汉化
+版本 v0.2.0-zh · 简体中文汉化
 
 [下载中文版 APK](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk) · [English](README.en.md) · [原项目](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
 
