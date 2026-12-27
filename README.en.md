@@ -1,42 +1,40 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="128" alt="Secure Snap icon">
+<img src="assets/icon.svg" width="96" alt="Secure Snap icon">
 
 # Secure Snap
 
-**Capture screens Android refuses to screenshot, without root**
+**Simplified Chinese Localization**
 
-[![Latest release](https://img.shields.io/github/v/release/jiufang0219/secure-snap-Chinese?label=release&color=1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/jiufang0219/secure-snap-Chinese/total?color=448AFF)](https://github.com/jiufang0219/secure-snap-Chinese/releases)
+[![Release](https://img.shields.io/badge/release-v0.2.0--zh-1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
-[![Android](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#compatibility)
-[![Simplified Chinese](https://img.shields.io/badge/Simplified%20Chinese-365%20strings-red)](#features)
+[![Android](https://img.shields.io/badge/Android-14%2B-3DDC84)](#compatibility)
+[![Chinese](https://img.shields.io/badge/Chinese-365%20strings-red)](#features)
 
-[![Download Chinese APK](https://img.shields.io/badge/Download%20Chinese%20APK-v0.2.0--zh-1A3A6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk)
-
-[简体中文](README.md) · [Original project sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) · [Issues](https://github.com/jiufang0219/secure-snap-Chinese/issues)
+[Download Chinese APK](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk) · [简体中文](README.md) · [Original Project](https://github.com/sazenlabs/secure-snap) · [Issues](https://github.com/jiufang0219/secure-snap-Chinese/issues)
 
 </div>
 
-> [!NOTE]
-> This is a Simplified Chinese localization of [Secure Snap](https://github.com/sazenlabs/secure-snap): all 365 UI strings are translated, with sources in [`app/src/main/res/values-zh-rCN/`](app/src/main/res/values-zh-rCN). Features match the original.
->
-> This build is signed with a different key and cannot be installed over the original. Save any captures you want to keep to the gallery, uninstall the original, then install this build.
+## Overview
 
-## Why
+Secure Snap is an Android application for capturing screens protected by `FLAG_SECURE`, which the system normally refuses to screenshot. It performs capture as the shell user through its built-in helper or [Shizuku](https://shizuku.rikka.app/), without requiring root access. Once watching is enabled, the standard screenshot action saves protected screens.
 
-Some apps block screenshots with `FLAG_SECURE`, so a normal screenshot comes back black or refused. Secure Snap captures those protected screens as the shell user, through its built-in helper or [Shizuku](https://shizuku.rikka.app/), **without root** — your usual screenshot buttons just work.
+All captures remain on the device. The application has no accounts and no analytics; internet access is used only to check for updates.
 
-Your captures stay on your phone: no accounts, no analytics. The internet is used only to check for app updates.
+## Localization
 
-| | |
-|---|---|
-| 📸 **Automatic capture** | Turn on watching, then screenshot normally in a protected app |
-| ⏱️ **Delayed capture** | Capture in 5 seconds, with time to switch apps |
-| 🎬 **Screen recording** | Record on Android 14+, up to 2 minutes, play in-app |
-| 🔒 **Private storage** | Gallery, or app-private storage gallery apps cannot read |
-| 🛡️ **Privacy by default** | No accounts or analytics; notifications never carry the image |
-| 🎨 **Material 3** | Light, Dark, and wallpaper colours (Material You) |
+This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release.
+
+This build is signed with a different key and cannot be installed over the original. Before installing, save any captures you wish to keep to the gallery, uninstall the original, and then install this build. Helper or Shizuku authorization and pairing may need to be set up again.
+
+## Key Features
+
+- **Automatic capture:** With watching enabled, a standard screenshot in a protected app is saved automatically.
+- **Delayed capture:** A five-second delay provides time to switch to the target app.
+- **Screen recording:** Available on Android 14 and later, up to two minutes, with in-app playback.
+- **Storage options:** Save to the system gallery or to app-private storage inaccessible to other apps.
+- **Privacy:** No accounts or analytics; notifications never contain capture images, and the app window is screenshot-protected by default.
+- **Theming:** Material 3 light, dark, and wallpaper-based themes.
 
 ---
 

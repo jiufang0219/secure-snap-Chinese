@@ -1,42 +1,42 @@
 <div align="center">
 
-<img src="assets/icon.svg" width="128" alt="Secure Snap 图标">
+<img src="assets/icon.svg" width="96" alt="Secure Snap 图标">
 
-# Secure Snap 安全截图
+# 安全截图
 
-**截下安卓不让截的画面，无需 Root**
+**Secure Snap**
 
-[![最新版本](https://img.shields.io/github/v/release/jiufang0219/secure-snap-Chinese?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
-[![下载量](https://img.shields.io/github/downloads/jiufang0219/secure-snap-Chinese/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=448AFF)](https://github.com/jiufang0219/secure-snap-Chinese/releases)
-[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
-[![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
-[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-365%20%E6%9D%A1%E5%B7%B2%E6%B1%89%E5%8C%96-red)](#功能)
+简体中文汉化版
 
-[![下载中文版 APK](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E4%B8%AD%E6%96%87%E7%89%88%20APK-v0.2.0--zh-1A3A6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk)
+[![版本](https://img.shields.io/badge/release-v0.2.0--zh-1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
+[![许可证](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+[![安卓](https://img.shields.io/badge/Android-14%2B-3DDC84)](#兼容性)
+[![中文](https://img.shields.io/badge/Chinese-365%20strings-red)](#功能)
 
-[English](README.en.md) · [原项目 sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
+[下载中文版 APK](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk) · [English](README.en.md) · [原项目](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
 
 </div>
 
-> [!NOTE]
-> 本仓库是 [Secure Snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版，界面 365 条文字已全部译为简体中文。功能与原版一致，汉化源码在 [`app/src/main/res/values-zh-rCN/`](app/src/main/res/values-zh-rCN)。
->
-> 本版签名与原版不同，无法直接覆盖安装原版。安装前请先把原版里要保留的截图保存到相册，卸载原版后再安装本版。
+## 项目简介
 
-## 为什么用它
+Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护、系统默认禁止截图的画面。本应用通过内置助手或 [Shizuku](https://shizuku.rikka.app/) 以 shell 用户身份执行截取操作，无需 Root 权限。启用监听后，用户在受保护应用中使用常规截图方式即可保存画面。
 
-有些应用会用 `FLAG_SECURE` 禁止截图，普通截图只能得到黑屏或被系统拒绝。Secure Snap 通过内置助手或 [Shizuku](https://shizuku.rikka.app/) 以 shell 身份截取这些受保护的画面，**无需 Root**，用平常的截图按键就能保存。
+全部截取内容均保存在设备本地。本应用不设账户，不进行数据统计；联网功能仅用于检查版本更新。
 
-你截下的内容只留在你的手机上：没有账号，没有数据统计，联网仅用于检查应用更新。
+## 汉化说明
 
-| | |
-|---|---|
-| 📸 **自动截取** | 打开监听后，在受保护的应用里正常截图即可自动保存 |
-| ⏱️ **延时截取** | 5 秒后截取，给你时间切换到目标应用 |
-| 🎬 **录屏** | 安卓 14+ 录制屏幕，最长 2 分钟，应用内播放 |
-| 🔒 **私有存储** | 可存相册，也可只存应用私有空间，相册类应用读不到 |
-| 🛡️ **隐私优先** | 无账号、无统计、通知不带图片，应用自身窗口默认防截图 |
-| 🎨 **Material 3** | 浅色、深色、壁纸取色（Material You） |
+本仓库为 [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版本。界面共 365 条文字已译为简体中文，汉化资源位于 `app/src/main/res/values-zh-rCN/`，功能与原版保持一致。
+
+本版本使用独立签名，无法直接覆盖安装原版。安装前，请将原版中需要保留的截图保存至相册，卸载原版后再安装本版本；助手或 Shizuku 的授权与配对可能需要重新设置。
+
+## 主要特性
+
+- **自动截取：**启用监听后，在受保护应用中以常规方式截图，画面将自动保存。
+- **延时截取：**提供 5 秒延时，便于切换至目标应用。
+- **屏幕录制：**支持安卓 14 及以上版本，最长录制 2 分钟，可在应用内播放。
+- **存储方式：**可保存至系统相册，或保存至应用私有存储，避免其他应用读取。
+- **隐私保护：**无账户、无数据统计，通知不包含截图内容；应用自身窗口默认启用防截图保护。
+- **界面主题：**支持 Material 3 浅色、深色及壁纸取色主题。
 
 ---
 
