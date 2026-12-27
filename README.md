@@ -2,7 +2,8 @@
 
 <img src="assets/icon.svg" width="128" alt="Secure Snap 图标">
 
-# Secure Snap · 安全截图
+# Secure Snap 
+# 安全截图
 
 **截下安卓不让截的画面，无需 Root**
 
