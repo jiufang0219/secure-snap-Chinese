@@ -1,10 +1,44 @@
-# Secure Snap（安全截图）
+<div align="center">
 
-[English](README.en.md)
+<img src="assets/icon.svg" width="128" alt="Secure Snap 图标">
 
-Secure Snap 是一款安卓应用，可以截取那些通常禁止截图的画面（`FLAG_SECURE`）。它通过内置助手或 [Shizuku](https://shizuku.rikka.app/) 获得所需权限，无需 Root。打开监听后，用平常的方式按截图键，就能保存安卓原本拒绝截取的受保护画面。
+# Secure Snap · 安全截图
 
-你截下的内容只留在你的手机上：没有账号，没有数据统计。联网仅用于检查应用更新。
+**截下安卓不让截的画面，无需 Root**
+
+[![最新版本](https://img.shields.io/github/v/release/jiufang0219/secure-snap-Chinese?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
+[![下载量](https://img.shields.io/github/downloads/jiufang0219/secure-snap-Chinese/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=448AFF)](https://github.com/jiufang0219/secure-snap-Chinese/releases)
+[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
+[![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
+[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-365%20%E6%9D%A1%E5%B7%B2%E6%B1%89%E5%8C%96-red)](#功能)
+
+[![下载中文版 APK](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E4%B8%AD%E6%96%87%E7%89%88%20APK-v0.2.0--zh-1A3A6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk)
+
+[English](README.en.md) · [原项目 sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
+
+</div>
+
+> [!NOTE]
+> 本仓库是 [Secure Snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版，界面 365 条文字已全部译为简体中文。功能与原版一致，汉化源码在 [`app/src/main/res/values-zh-rCN/`](app/src/main/res/values-zh-rCN)。
+>
+> 本版签名与原版不同，无法直接覆盖安装原版。安装前请先把原版里要保留的截图保存到相册，卸载原版后再安装本版。
+
+## 为什么用它
+
+有些应用会用 `FLAG_SECURE` 禁止截图，普通截图只能得到黑屏或被系统拒绝。Secure Snap 通过内置助手或 [Shizuku](https://shizuku.rikka.app/) 以 shell 身份截取这些受保护的画面，**无需 Root**，用平常的截图按键就能保存。
+
+你截下的内容只留在你的手机上：没有账号，没有数据统计，联网仅用于检查应用更新。
+
+| | |
+|---|---|
+| 📸 **自动截取** | 打开监听后，在受保护的应用里正常截图即可自动保存 |
+| ⏱️ **延时截取** | 5 秒后截取，给你时间切换到目标应用 |
+| 🎬 **录屏** | 安卓 14+ 录制屏幕，最长 2 分钟，应用内播放 |
+| 🔒 **私有存储** | 可存相册，也可只存应用私有空间，相册类应用读不到 |
+| 🛡️ **隐私优先** | 无账号、无统计、通知不带图片，应用自身窗口默认防截图 |
+| 🎨 **Material 3** | 浅色、深色、壁纸取色（Material You） |
+
+---
 
 ## 功能
 

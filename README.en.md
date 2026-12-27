@@ -1,10 +1,44 @@
+<div align="center">
+
+<img src="assets/icon.svg" width="128" alt="Secure Snap icon">
+
 # Secure Snap
 
-[简体中文](README.md)
+**Capture screens Android refuses to screenshot, without root**
 
-Secure Snap is an Android app that captures screens which normally block screenshots (`FLAG_SECURE`). It gets the access it needs from a built-in helper or from [Shizuku](https://shizuku.rikka.app/), without root, so a normal screenshot button press can save a protected screen that Android would otherwise refuse.
+[![Latest release](https://img.shields.io/github/v/release/jiufang0219/secure-snap-Chinese?label=release&color=1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/jiufang0219/secure-snap-Chinese/total?color=448AFF)](https://github.com/jiufang0219/secure-snap-Chinese/releases)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
+[![Android](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#compatibility)
+[![Simplified Chinese](https://img.shields.io/badge/Simplified%20Chinese-365%20strings-red)](#features)
+
+[![Download Chinese APK](https://img.shields.io/badge/Download%20Chinese%20APK-v0.2.0--zh-1A3A6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk)
+
+[简体中文](README.md) · [Original project sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) · [Issues](https://github.com/jiufang0219/secure-snap-Chinese/issues)
+
+</div>
+
+> [!NOTE]
+> This is a Simplified Chinese localization of [Secure Snap](https://github.com/sazenlabs/secure-snap): all 365 UI strings are translated, with sources in [`app/src/main/res/values-zh-rCN/`](app/src/main/res/values-zh-rCN). Features match the original.
+>
+> This build is signed with a different key and cannot be installed over the original. Save any captures you want to keep to the gallery, uninstall the original, then install this build.
+
+## Why
+
+Some apps block screenshots with `FLAG_SECURE`, so a normal screenshot comes back black or refused. Secure Snap captures those protected screens as the shell user, through its built-in helper or [Shizuku](https://shizuku.rikka.app/), **without root** — your usual screenshot buttons just work.
 
 Your captures stay on your phone: no accounts, no analytics. The internet is used only to check for app updates.
+
+| | |
+|---|---|
+| 📸 **Automatic capture** | Turn on watching, then screenshot normally in a protected app |
+| ⏱️ **Delayed capture** | Capture in 5 seconds, with time to switch apps |
+| 🎬 **Screen recording** | Record on Android 14+, up to 2 minutes, play in-app |
+| 🔒 **Private storage** | Gallery, or app-private storage gallery apps cannot read |
+| 🛡️ **Privacy by default** | No accounts or analytics; notifications never carry the image |
+| 🎨 **Material 3** | Light, Dark, and wallpaper colours (Material You) |
+
+---
 
 ## Features
 
