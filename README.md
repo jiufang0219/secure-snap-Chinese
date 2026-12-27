@@ -1,211 +1,177 @@
-<div align="center">
+# Secure Snap
 
-<img src="assets/icon.svg" width="128" alt="Secure Snap 图标">
+[简体中文](README.zh-CN.md)
 
-# Secure Snap · 安全截图
+Secure Snap is an Android app that captures screens which normally block screenshots (`FLAG_SECURE`). It gets the access it needs from a built-in helper or from [Shizuku](https://shizuku.rikka.app/), without root, so a normal screenshot button press can save a protected screen that Android would otherwise refuse.
 
-**截下安卓不让截的画面，无需 Root**
+Your captures stay on your phone: no accounts, no analytics. The internet is used only to check for app updates.
 
-[![最新版本](https://img.shields.io/github/v/release/jiufang0219/secure-snap-Chinese?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&color=1A3A6B)](https://github.com/jiufang0219/secure-snap-Chinese/releases/latest)
-[![下载量](https://img.shields.io/github/downloads/jiufang0219/secure-snap-Chinese/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&color=448AFF)](https://github.com/jiufang0219/secure-snap-Chinese/releases)
-[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
-[![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
-[![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-365%20%E6%9D%A1%E5%B7%B2%E6%B1%89%E5%8C%96-red)](#功能)
+## Features
 
-[![下载中文版 APK](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%E4%B8%AD%E6%96%87%E7%89%88%20APK-v0.2.0--zh-1A3A6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jiufang0219/secure-snap-Chinese/releases/download/v0.2.0-zh/securesnap-0.2.0-zh.apk)
+- **Automatic protected capture** — turn on watching, then take a screenshot the normal way in a protected app. Secure Snap detects the screenshot and saves the protected screen.
+- **Manual capture** — **Capture in 5 seconds** gives you time to switch to the app you want to capture.
+- **Protected provenance** — captures are marked as protected and shown in a two-column gallery.
+- **Gallery or private storage** — save captures to `Pictures/Screenshots`, or keep them in app-private storage that gallery apps cannot read.
+- **Multi-select** — select several captures to save app-only files to the gallery, or delete them together.
+- **Screen recording** — record the screen on Android 14+ and play the videos inside the app. See [Screen recording](#screen-recording).
+- **Update check** — see whether a newer version is out and read what changed. See [Updates](#updates).
+- **Full-resolution viewer** — paging, double-tap zoom/pan, share, and one delete action with confirmation.
+- **Diagnostic report** — Settings → Feedback has steps for each kind of problem, shows you the exact text, and lets you email, share or copy it. Logging is off until you start it, and you can stop it and delete the log at any time. It holds no pictures, and app names are hidden unless you turn them on.
+- **Material 3 themes** — Light, Dark, and wallpaper colours (Material You).
+- **Privacy by default** — the app's own window is `FLAG_SECURE`; optional in Settings → Privacy. Notifications never contain the screenshot image.
 
-[English](README.en.md) · [原项目 sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) · [问题反馈](https://github.com/jiufang0219/secure-snap-Chinese/issues)
+## Requirements
 
-</div>
+- Android 12 or newer (`minSdk 31`).
+- **Android 14+ for protected-screen capture.** Android 12–13 cannot capture `FLAG_SECURE` screens, including with root; see [Compatibility](#compatibility).
+- Developer options with Wireless debugging, and Wi-Fi while starting the helper.
+- No other app. If you already use [Shizuku](https://shizuku.rikka.app/), you can use that instead.
 
-> [!NOTE]
-> 本仓库是 [Secure Snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版，界面 365 条文字已全部译为简体中文。功能与原版一致，汉化源码在 [`app/src/main/res/values-zh-rCN/`](app/src/main/res/values-zh-rCN)。
->
-> 本版签名与原版不同，无法直接覆盖安装原版。安装前请先把原版里要保留的截图保存到相册，卸载原版后再安装本版。
+## Install
 
-## 为什么用它
+1. Download `securesnap-<version>-release.apk` from [Releases](https://github.com/sazenlabs/secure-snap/releases).
+2. Allow installing unknown apps for your browser or file manager, then open the APK.
+3. Install and open **Secure Snap**.
 
-有些应用会用 `FLAG_SECURE` 禁止截图，普通截图只能得到黑屏或被系统拒绝。Secure Snap 通过内置助手或 [Shizuku](https://shizuku.rikka.app/) 以 shell 身份截取这些受保护的画面，**无需 Root**，用平常的截图按键就能保存。
+## First run
 
-你截下的内容只留在你的手机上：没有账号，没有数据统计，联网仅用于检查应用更新。
+1. On the home screen, tap **Start the helper**, turn on **Wireless debugging** and tap **Pair**. Open **Pair device with pairing code** and type the code into the Secure Snap notification. Pairing is needed once.
+2. After each restart of the phone, turn Wireless debugging on and tap **Start** again. It can be turned off once the helper runs.
+3. Turn on the watching switch on the home screen.
+4. Open any protected app and use your normal screenshot buttons (power + volume down, three-finger swipe, etc.).
+5. The capture appears in **Recent Captures**.
 
-| | |
-|---|---|
-| 📸 **自动截取** | 打开监听后，在受保护的应用里正常截图即可自动保存 |
-| ⏱️ **延时截取** | 5 秒后截取，给你时间切换到目标应用 |
-| 🎬 **录屏** | 安卓 14+ 录制屏幕，最长 2 分钟，应用内播放 |
-| 🔒 **私有存储** | 可存相册，也可只存应用私有空间，相册类应用读不到 |
-| 🛡️ **隐私优先** | 无账号、无统计、通知不带图片，应用自身窗口默认防截图 |
-| 🎨 **Material 3** | 浅色、深色、壁纸取色（Material You） |
+The app explains the same flow in **How it works**.
 
----
+**With Shizuku instead:** choose **Settings → How Secure Snap gets access → Shizuku**, start Shizuku, then tap **Allow** in Secure Snap. The app picks Shizuku by itself when it is already installed. The same place has **Stop the helper** and **Stop Shizuku**; stopping Shizuku also stops it for other apps.
 
-## 功能
+## Captures and storage
 
-- **自动截取受保护画面** —— 打开监听后，在受保护的应用里用平常的方式截图。Secure Snap 会检测到这次截图，并保存受保护的画面。
-- **手动截取** —— **5 秒后截取**会给你时间切换到想截的应用。
-- **受保护标记** —— 截下的画面会被标记为受保护内容，并以双列画廊的形式显示。
-- **相册或私有存储** —— 可以保存到 `Pictures/Screenshots`，也可以保存在应用私有存储中，相册类应用无法读取。
-- **多选** —— 可以同时选择多张截图，把仅保存在应用内的文件保存到相册，或一起删除。
-- **录屏** —— 在安卓 14 及以上版本录制屏幕，并在应用内播放录像。见[录屏](#录屏)。
-- **检查更新** —— 查看是否有新版本，并阅读更新内容。见[更新](#更新)。
-- **全分辨率查看器** —— 支持翻页、双击缩放和平移、分享，以及带确认提示的删除操作。
-- **诊断报告** —— 「设置 → 反馈」里有针对各类问题的处理步骤，会显示确切的报告文本，并可通过邮件发送、分享或复制。日志在你主动开启前不会记录，你可以随时停止并删除日志。报告不包含图片，除非你主动打开，否则应用名称也会被隐藏。
-- **Material 3 主题** —— 浅色、深色和壁纸取色（Material You）。
-- **默认保护隐私** —— 应用自身窗口带有 `FLAG_SECURE`；可在「设置 → 隐私」中调整。通知中绝不包含截图图片。
+Settings → Captures chooses where new captures go:
 
-## 系统要求
+- **Gallery** — pictures in `Pictures/Screenshots`, videos in `Movies/Secure Snap`, visible to gallery and other apps.
+- **Secure Snap only** — private app storage, readable only by Secure Snap.
 
-- 安卓 12 或更高版本（`minSdk 31`）。
-- **截取受保护画面需要安卓 14 或更高版本。**安卓 12–13 无法截取 `FLAG_SECURE` 画面，即使有 Root 也不行；见[兼容性](#兼容性)。
-- 开发者选项中的无线调试，以及启动助手时可用的 Wi-Fi。
-- 无需其他应用。如果你已经在用 [Shizuku](https://shizuku.rikka.app/)，也可以改用它。
+For existing app-only captures, use **Select** in Recent Captures (or long-press a thumbnail), choose the captures, then **Save to gallery** or **Delete**. Delete asks for confirmation.
 
-## 安装
+## Screen recording
 
-1. 从 [Releases](https://github.com/sazenlabs/secure-snap/releases) 下载 `securesnap-<version>-release.apk`。
-2. 允许你的浏览器或文件管理器安装未知应用，然后打开这个 APK。
-3. 安装并打开 **Secure Snap**。
+Tap **Record screen** on the home screen. You get 3 seconds to switch apps, then it records until you tap stop or 2 minutes pass. Pick 15, 20 or 30 frames a second in **Settings → Screen recording**.
 
-## 首次运行
+Limits:
 
-1. 在主屏幕点按**启动助手**，打开**无线调试**，再点按**配对**。打开**使用配对码配对设备**，把配对码输入 Secure Snap 的通知中。配对只需要做一次。
-2. 每次重启手机后，打开无线调试，再点按**启动**。助手运行起来后，就可以关掉无线调试。
-3. 打开主屏幕上的监听开关。
-4. 打开任意受保护的应用，用平常的截图方式截图（电源键＋音量减键、三指下滑等）。
-5. 截下的画面会出现在**最近截取**中。
+- Android 14 or newer.
+- No sound.
+- Up to 2 minutes per video.
+- Protected streaming video (DRM) can't be recorded.
+- Recording uses a lot of memory while it runs.
+- Tested on an OPPO with Android 17 and on Android 14 to 16 emulators.
 
-应用内的**使用方法**里也有同样的流程说明。
+## Updates
 
-**改用 Shizuku：**选择「设置 → Secure Snap 如何获得权限 → Shizuku」，启动 Shizuku，然后在 Secure Snap 中点按**允许**。如果手机上已经装有 Shizuku，应用会自动选择它。同一位置还有**停止助手**和**停止 Shizuku**；停止 Shizuku 也会让其他应用无法继续使用它。
+**Settings → Updates → Check for updates** asks GitHub for the latest release and shows its notes. **Check automatically** is off unless you turn it on, and then checks at most once a day when you open the app. The app never downloads or installs anything by itself; the button opens the release page in your browser.
 
-## 截图与存储
+Nothing about you or your captures is sent. GitHub sees your internet address, like any website you open.
 
-「设置 → 截取内容」决定新截取的内容保存在哪里：
+## Privacy and security
 
-- **相册** —— 图片保存在 `Pictures/Screenshots`，视频保存在 `Movies/Secure Snap`，相册和其他应用都能看到。
-- **仅 Secure Snap** —— 保存在应用私有存储中，只有 Secure Snap 能读取。
+- The internet permission is used only for the update check. Nothing is uploaded. Diagnostic reports leave the phone only when you send one yourself.
+- Captures are local files; the app does not create an account or a cloud copy.
+- Result notifications use `VISIBILITY_SECRET` and never contain the bitmap.
+- The app's own window is `FLAG_SECURE` by default, so screenshots of the app are blocked. Turn this off in **Settings → Privacy → Allow screenshots of Secure Snap** if you need to screenshot the app.
+- The built-in helper talks only to this phone's own Wireless debugging (127.0.0.1) and hands its connection only to Secure Snap. Its key stays in the app's private storage. To remove the access, delete Secure Snap under Wireless debugging → Paired devices.
+- The helper (or Shizuku) runs capture code as the shell user. The app itself does not request root.
 
-对于已有的、仅保存在应用内的截图，在「最近截取」中点按**选择**（或长按缩略图），选中截图后选择**保存到相册**或**删除**。删除时会要求确认。
+## Compatibility
 
-## 录屏
-
-在主屏幕点按**录制屏幕**。你有 3 秒时间切换应用，随后开始录制，直到你点按停止，或录满 2 分钟。在「设置 → 录屏」中可以选择每秒 15、20 或 30 帧。
-
-限制：
-
-- 需要安卓 14 或更高版本。
-- 没有声音。
-- 每个视频最长 2 分钟。
-- 受保护的流媒体视频（DRM）无法录制。
-- 录制运行时会占用较多内存。
-- 已在安卓 17 的 OPPO 手机，以及安卓 14 至 16 的模拟器上测试。
-
-## 更新
-
-「设置 → 更新 → 检查更新」会向 GitHub 查询最新版本并显示更新说明。**自动检查**默认关闭，打开后最多在你打开应用时每天检查一次。应用绝不会自行下载或安装任何内容；按钮只会在浏览器中打开版本发布页面。
-
-关于你或你的截图的任何信息都不会被发送。GitHub 能看到你的 IP 地址，就像你打开任何网站时一样。
-
-## 隐私与安全
-
-- 联网权限仅用于检查更新。不会上传任何内容。诊断报告只有在你自己发送时才会离开手机。
-- 截取的内容是本地文件；应用不会创建账号，也不会创建云端副本。
-- 结果通知使用 `VISIBILITY_SECRET`，绝不包含图片本身。
-- 应用自身窗口默认带有 `FLAG_SECURE`，因此无法截取应用本身的画面。如果你需要截取应用画面，可在「设置 → 隐私 → 允许截取 Secure Snap 的画面」中关闭这一项。
-- 内置助手只与这部手机自身的无线调试（127.0.0.1）通信，并只把连接交给 Secure Snap。它的密钥保存在应用私有存储中。如需移除这一权限，在「无线调试 → 已配对设备」中删除 Secure Snap。
-- 助手（或 Shizuku）以 shell 用户身份运行截取代码。应用本身不要求 Root。
-
-## 兼容性
-
-| 安卓版本 | API | 截取受保护画面 |
+| Android | API | Protected capture |
 |---|---|---|
-| 12 | 31 | **不支持** |
-| 12L | 32 | **不支持** |
-| 13 | 33 | **不支持** |
-| 14 | 34 | 可以 |
-| 15 | 35 | 可以 |
-| 16 | 36 | 可以（已在 OPPO CPH2825 / ColorOS 上测试） |
-| 17 | 37 | 可以（已在 OPPO / ColorOS 和模拟器上测试） |
+| 12 | 31 | **Not supported** |
+| 12L | 32 | **Not supported** |
+| 13 | 33 | **Not supported** |
+| 14 | 34 | Works |
+| 15 | 35 | Works |
+| 16 | 36 | Works (tested on OPPO CPH2825 / ColorOS) |
+| 17 | 37 | Works (tested on OPPO / ColorOS and the emulator) |
 
-安卓 12–13 会拒绝所有非系统 uid 读取受保护图层，包括 Root。`CAPTURE_BLACKOUT_CONTENT` 是签名权限；Shizuku 以 shell 用户（uid 2000）身份运行。在安卓 12–13 上，唯一的办法是升级到安卓 14 或更高版本，或使用能移除 `FLAG_SECURE` 的 LSPosed/Magisk 模块。
+Android 12–13 refuse secure layers to every non-system uid, including root. `CAPTURE_BLACKOUT_CONTENT` is a signature permission; Shizuku runs as the shell user (uid 2000). The only options on 12–13 are Android 14+ or an LSPosed/Magisk module that removes `FLAG_SECURE`.
 
-## 从源码构建
+## Build from source
 
-要求：JDK 17、Android SDK 36（`compileSdk 36`）。
+Requirements: JDK 17, Android SDK 36 (`compileSdk 36`).
 
 ```bash
 ./gradlew assembleDebug
 ./gradlew assembleRelease
 ```
 
-在 Windows 上使用 `gradlew.bat`。Release APK 会生成到 `app/build/outputs/apk/release/`。
+On Windows use `gradlew.bat`. Release APKs are written to `app/build/outputs/apk/release/`.
 
-Release 签名会读取 `_working/release-keystore.properties`（如果该文件存在）；这个文件和密钥库有意**不**提交到仓库。没有它们时，Release 构建会回退到 debug 密钥。维护者必须备份好私有的 Release 密钥：丢失它将无法再覆盖更新已安装的 Release 版本。
+Release signing reads `_working/release-keystore.properties` when present; that file and the keystore are intentionally **not** committed. Without them, the release build falls back to the debug key. Maintainers must keep the private release key backed up: losing it prevents future updates over an installed release.
 
-## 项目结构
+## Project layout
 
 ```
-app/                         安卓应用（Compose，minSdk 31，targetSdk 36）
+app/                         Android app (Compose, minSdk 31, targetSdk 36)
   src/main/java/.../
-    MainActivity.kt          主页、设置、截图列表、多选、查看器
-    CaptureService.kt        Shell 助手：logcat/按键触发、屏幕截取
-    HelperAccess.kt          所选的 shell 权限获取方式；其余部分只通过它访问
-    OwnAccess.kt             内置助手：与 shell 进程的连接
-    ShizukuAccess.kt         通过 Shizuku 实现同样的功能
-    HelperMain.kt            内置助手 shell 进程的入口
-    HelperProvider.kt        这些进程交出连接的地方
-    AdbClient.kt             通过无线调试配对并执行一条 shell 命令
-    Connector.kt             查找无线调试并启动助手
-    PairingService.kt        配对码通知
-    ConnectActivity.kt       助手设置界面
-    LogcatWatcher.kt         前台监听服务与触发验证
-    SnapClient.kt            应用端的助手连接与截取入口
-    CaptureStore.kt          图片和视频的相册/私有存储、缩略图
-    Recorder.kt              录屏状态与设置
-    UpdateChecker.kt         版本检查与更新说明文本
-    UpdateScreen.kt          更新设置与主页更新卡片
-    Diagnostics.kt           本地事件日志与报告文本
-    ReportScreen.kt          报告步骤、预览，以及邮件、分享和复制
-    CaptureStatus.kt         上次截取结果，用于失败恢复
-    SnapNotifier.kt          结果与失败通知
-    WatcherTileService.kt    快捷设置磁贴
-    WatcherWidget.kt         主屏幕小组件
-    Theme.kt                 Material 3 浅色 / 深色 / Material You
-_working/                    兼容性测试框架、原型图、测试目标应用
-AGENTS.md                    详细的工程交接说明与历史记录
+    MainActivity.kt          Home, settings, capture list, multi-select, viewer
+    CaptureService.kt        Shell helper: logcat/key triggers, screen capture
+    HelperAccess.kt          The chosen way to get shell access; everything else uses only this
+    OwnAccess.kt             Built-in helper: connection to the shell processes
+    ShizukuAccess.kt         The same through Shizuku
+    HelperMain.kt            Entry point of the built-in helper's shell processes
+    HelperProvider.kt        Where those processes hand over their connection
+    AdbClient.kt             Pairing and one shell command over Wireless debugging
+    Connector.kt             Finds Wireless debugging and starts the helper
+    PairingService.kt        Pairing code notification
+    ConnectActivity.kt       Helper setup screen
+    LogcatWatcher.kt         Foreground watcher service and trigger validation
+    SnapClient.kt            App-side helper connection and capture entry point
+    CaptureStore.kt          Gallery / private storage for pictures and videos, thumbnails
+    Recorder.kt              Screen recording state and settings
+    UpdateChecker.kt         Release check and release note text
+    UpdateScreen.kt          Updates settings and the Home update card
+    Diagnostics.kt           Local event log and the report text
+    ReportScreen.kt          Report steps, preview with email, share and copy
+    CaptureStatus.kt         Last capture result for failure recovery
+    SnapNotifier.kt          Result and failure notifications
+    WatcherTileService.kt    Quick Settings tile
+    WatcherWidget.kt         Home-screen widget
+    Theme.kt                 Material 3 Light / Dark / Material You
+_working/                    Compatibility harness, mockup, test target app
+AGENTS.md                    Detailed engineering handover and history
 ```
 
-## 工作原理
+## How it works
 
-- 应用启动一个前台监听服务，并让内置助手或 Shizuku 以 shell 用户身份运行 `CaptureService`。
-- 助手监听 logcat 中的截图操作和电源键＋音量减键组合，检查当前焦点窗口是否受保护，然后截取它。
-- 截取的画面通过管道传回，并写入 MediaStore 或私有存储。
-- 在安卓 14 及以上版本，助手调用 `WindowManagerService.captureDisplay`；在安卓 17（API 37）上，它使用带 `ScreenCaptureParams` 的 `IWindowManager.screenCapture`。
-- log 触发只接受来自受信任系统 uid/系统应用的记录，已知的误报日志（输入法截图、媒体扫描、厂商传感器日志、通知）会被过滤。
+- The app starts a foreground watcher and asks the built-in helper or Shizuku to run `CaptureService` as the shell user.
+- The helper watches logcat for screenshot actions and the power/volume-down key combo, checks that the focused window is secure, then captures it.
+- The capture is streamed back over a pipe and written either to MediaStore or private storage.
+- On Android 14+ the helper reaches `WindowManagerService.captureDisplay`; on Android 17 (API 37) it uses `IWindowManager.screenCapture` with `ScreenCaptureParams`.
+- Log triggers are accepted only from trusted system uids/system apps, and known false-positive logs (IME screenshot, media scanner, vendor sensor logs, notifications) are filtered.
 
-## 已知限制
+## Known limitations
 
-- 安卓 12–13 无法截取受保护画面；应用会如实说明这一点，而不是暗示 Root 能解决。
-- 助手或 Shizuku 必须处于运行状态，手机每次重启后都要重新启动；开发者选项和无线调试必须保持可用。
-- 如果你的手机上普通截图检测不起作用，请使用电源键＋音量减键。
-- 两次截图之间请间隔 2 秒，否则它们可能被保存为一张。
-- 应用保护的视频（Netflix、Hulu 等）无法截取。有些手机会报错，有些会保存一张黑图。
-- 三星（One UI 6.1 至 9）：自动截取已在 0.1.2 中修复，并已由一位 Galaxy S26 Ultra（安卓 17，One UI 9）用户确认可用。在 Galaxy Z Flip 5（安卓 17，One UI 9）上同样可用。
-- 安卓 15 的小米 HyperOS：无法截取受保护画面。系统本身会拒绝，应用无法绕过。已在小米 14（HyperOS 2）上确认。一位 Poco X6 Neo（HyperOS 3）用户也报告无法使用。
-- 本应用不在 Google Play 上架。
+- Android 12–13 cannot capture protected screens; the app states this instead of implying root will fix it.
+- The helper or Shizuku must be running, and started again after each restart of the phone; developer options and Wireless debugging must stay available.
+- If normal screenshot detection does not work on your phone, use power + volume down.
+- Leave 2 seconds between screenshots, or they can be saved as one capture.
+- Video that an app protects (Netflix, Hulu and similar) can't be captured. Some phones show an error, others save a black picture.
+- Samsung (One UI 6.1 to 9): automatic capture was fixed in 0.1.2 and confirmed by a user on a Galaxy S26 Ultra (Android 17, One UI 9). Also works on a Galaxy Z Flip 5 (Android 17, One UI 9).
+- Xiaomi with HyperOS on Android 15: protected screens can't be captured. The system itself refuses, and the app can't get around it. Confirmed on a Xiaomi 14 (HyperOS 2). A user with a Poco X6 Neo (HyperOS 3) reports that it does not work there either.
+- The app is not distributed on Google Play.
 
-## 请负责任地使用
+## Use responsibly
 
-Secure Snap 用于保存你自己的信息，例如你自己的账号、票据和记录。应用禁止截图自有其原因，因此请尊重他人的隐私、你所用应用的条款，以及你所在地的法律。你需要对自己截取的内容负责。本应用不提供任何担保。
+Secure Snap is for saving your own information, such as your own accounts, tickets and records. Apps block screenshots for a reason, so respect other people's privacy, the terms of the apps you use, and the law where you live. You are responsible for what you capture. The app comes with no warranty.
 
-## 许可证
+## Licence
 
-版权所有 (C) 2026 Sazen Labs。Secure Snap 是 [GNU 通用公共许可证 v3.0](LICENSE) 下的自由软件：你可以使用、研究、分享和修改它，你分发的任何版本都必须保持同一许可证，并提供其源代码。
+Copyright (C) 2026 Sazen Labs. Secure Snap is free software under the [GNU General Public License v3.0](LICENSE): you may use, study, share and change it, and any version you distribute must stay under the same licence with its source available.
 
-## 致谢
+## Credits
 
-- RikkaApps 的 [Shizuku](https://github.com/RikkaApps/Shizuku)，用于 shell 级别的截取，也是内置助手的参照模型。
-- [libadb-android](https://github.com/MuntashirAkon/libadb-android)（GPL-3.0-or-later 或 Apache-2.0），配对码部分的参照；以及 [spake2-java](https://github.com/MuntashirAkon/spake2-java)（LGPL-3.0）。
-- [Conscrypt](https://github.com/google/conscrypt)（Apache-2.0）。
-- 使用 Jetpack Compose 和 Material 3 构建。
+- [Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps, used for shell-level capture, and the model for the built-in helper.
+- [libadb-android](https://github.com/MuntashirAkon/libadb-android) (GPL-3.0-or-later or Apache-2.0), the reference for the pairing code, and [spake2-java](https://github.com/MuntashirAkon/spake2-java) (LGPL-3.0).
+- [Conscrypt](https://github.com/google/conscrypt) (Apache-2.0).
+- Built with Jetpack Compose and Material 3.
