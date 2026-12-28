@@ -6,6 +6,7 @@
 
 **Simplified Chinese Localization**
 
+<a href="#localization"><img src="assets/jiufang-central-tech-badge.png" height="22" alt="九方中央科技 localization publisher"></a>
 [![License](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 [![Android](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#compatibility)
 
@@ -26,8 +27,6 @@ All captures remain on the device. The application has no accounts and no analyt
 This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). Resources are in `app/src/main/res/values-zh-rCN/`, and functionality matches the original release.
 
 <div align="center">
-
-<img src="assets/jiufang-central-tech.svg" width="132" alt="九方中央科技 emblem">
 
 **Undertaken by**：九方中央科技
 
@@ -225,3 +224,15 @@ Copyright (C) 2026 Sazen Labs. Secure Snap is free software under the [GNU Gener
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android) (GPL-3.0-or-later or Apache-2.0), the reference for the pairing code, and [spake2-java](https://github.com/MuntashirAkon/spake2-java) (LGPL-3.0).
 - [Conscrypt](https://github.com/google/conscrypt) (Apache-2.0).
 - Built with Jetpack Compose and Material 3.
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jiufang-central-tech-logo-dark.png">
+  <img src="assets/jiufang-central-tech-logo-light.png" width="460" alt="九方中央科技">
+</picture>
+
+
+</div>

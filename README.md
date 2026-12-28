@@ -8,6 +8,7 @@
 
 简体中文汉化版
 
+<a href="#汉化说明"><img src="assets/jiufang-central-tech-badge.png" height="22" alt="九方中央科技 汉化发布"></a>
 [![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-GPL--3.0-blue)](LICENSE)
 [![安卓版本](https://img.shields.io/badge/Android-14%2B-3DDC84?logo=android&logoColor=white)](#兼容性)
 
@@ -28,8 +29,6 @@ Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护�
 本仓库为 [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版本。汉化资源位于 `app/src/main/res/values-zh-rCN/`，功能与原版保持一致。
 
 <div align="center">
-
-<img src="assets/jiufang-central-tech.svg" width="132" alt="九方中央科技标志">
 
 **汉化承担单位**：九方中央科技
 
@@ -227,3 +226,15 @@ Secure Snap 用于保存你自己的信息，例如你自己的账号、票据�
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android)（GPL-3.0-or-later 或 Apache-2.0），配对码部分的参照；以及 [spake2-java](https://github.com/MuntashirAkon/spake2-java)（LGPL-3.0）。
 - [Conscrypt](https://github.com/google/conscrypt)（Apache-2.0）。
 - 使用 Jetpack Compose 和 Material 3 构建。
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jiufang-central-tech-logo-dark.png">
+  <img src="assets/jiufang-central-tech-logo-light.png" width="460" alt="九方中央科技">
+</picture>
+
+
+</div>
