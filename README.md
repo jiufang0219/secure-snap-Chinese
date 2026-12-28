@@ -25,7 +25,7 @@ Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护�
 
 ## 汉化说明
 
-本仓库为 [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版本。界面共 365 条文字已译为简体中文，汉化资源位于 `app/src/main/res/values-zh-rCN/`，功能与原版保持一致。
+本仓库为 [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap) 的简体中文汉化版本。界面共 365 条文字已译为简体中文，汉化资源位于 `app/src/main/res/values-zh-rCN/`，功能与原版保持一致。本汉化工作由九方中央科技承担，具体由九方南宫、九方星耀共同完成。
 
 本版本使用独立签名，无法直接覆盖安装原版。安装前，请将原版中需要保留的截图保存至相册，卸载原版后再安装本版本；助手或 Shizuku 的授权与配对可能需要重新设置。
 
@@ -206,7 +206,7 @@ Secure Snap 用于保存你自己的信息，例如你自己的账号、票据�
 ## 致谢
 
 - 感谢原作者 Sazen Labs 制作 Secure Snap 并将其开源。
-- 感谢九方南宫与九方星耀完成简体中文汉化。
+- 感谢九方中央科技（九方南宫、九方星耀）承担并完成简体中文汉化工作。
 - RikkaApps 的 [Shizuku](https://github.com/RikkaApps/Shizuku)，用于 shell 级别的截取，也是内置助手的参照模型。
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android)（GPL-3.0-or-later 或 Apache-2.0），配对码部分的参照；以及 [spake2-java](https://github.com/MuntashirAkon/spake2-java)（LGPL-3.0）。
 - [Conscrypt](https://github.com/google/conscrypt)（Apache-2.0）。

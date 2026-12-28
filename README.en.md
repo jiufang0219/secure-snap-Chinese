@@ -23,7 +23,7 @@ All captures remain on the device. The application has no accounts and no analyt
 
 ## Localization
 
-This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release.
+This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release. The localization was undertaken by 九方中央科技, specifically 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight).
 
 This build is signed with a different key and cannot be installed over the original. Before installing, save any captures you wish to keep to the gallery, uninstall the original, and then install this build. Helper or Shizuku authorization and pairing may need to be set up again.
 
@@ -204,7 +204,7 @@ Copyright (C) 2026 Sazen Labs. Secure Snap is free software under the [GNU Gener
 ## Credits
 
 - Thanks to the original author, Sazen Labs, for creating Secure Snap and open-sourcing it.
-- Thanks to 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight) for the Simplified Chinese localization.
+- Thanks to 九方中央科技 (九方南宫, J.F South Palace, and 九方星耀, J.F Starlight) for undertaking and completing the Simplified Chinese localization.
 - [Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps, used for shell-level capture, and the model for the built-in helper.
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android) (GPL-3.0-or-later or Apache-2.0), the reference for the pairing code, and [spake2-java](https://github.com/MuntashirAkon/spake2-java) (LGPL-3.0).
 - [Conscrypt](https://github.com/google/conscrypt) (Apache-2.0).
