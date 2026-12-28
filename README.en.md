@@ -23,7 +23,7 @@ All captures remain on the device. The application has no accounts and no analyt
 
 ## Localization
 
-This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release. The localization was undertaken by 九方中央科技, specifically 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight).
+This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release. The localization was undertaken under the auspices of 九方中央科技, and was carried out jointly by 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight). All 365 user-interface strings were translated and reviewed individually, with due regard to accuracy and consistency, and functionality remains identical to the original release. This edition is published so that Simplified Chinese users may use the application without language barriers, and as a tribute to the original author’s commitment to open source.
 
 This build is signed with a different key and cannot be installed over the original. Before installing, save any captures you wish to keep to the gallery, uninstall the original, and then install this build. Helper or Shizuku authorization and pairing may need to be set up again.
 
@@ -203,8 +203,8 @@ Copyright (C) 2026 Sazen Labs. Secure Snap is free software under the [GNU Gener
 
 ## Credits
 
-- Thanks to the original author, Sazen Labs, for creating Secure Snap and open-sourcing it.
-- Thanks to 九方中央科技 (九方南宫, J.F South Palace, and 九方星耀, J.F Starlight) for undertaking and completing the Simplified Chinese localization.
+- Sincere thanks are extended to the original author, Sazen Labs, for creating Secure Snap and releasing it as open source under the GNU General Public License v3.0, without which this localization would not have been possible.
+- Thanks are extended to 九方中央科技, under whose auspices this Simplified Chinese localization was undertaken and completed jointly by 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight).
 - [Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps, used for shell-level capture, and the model for the built-in helper.
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android) (GPL-3.0-or-later or Apache-2.0), the reference for the pairing code, and [spake2-java](https://github.com/MuntashirAkon/spake2-java) (LGPL-3.0).
 - [Conscrypt](https://github.com/google/conscrypt) (Apache-2.0).
