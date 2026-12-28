@@ -23,7 +23,23 @@ All captures remain on the device. The application has no accounts and no analyt
 
 ## Localization
 
-This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). All 365 user-interface strings have been translated, with resources in `app/src/main/res/values-zh-rCN/`. Functionality matches the original release. The localization was undertaken under the auspices of 九方中央科技, and was carried out jointly by 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight). All 365 user-interface strings were translated and reviewed individually, with due regard to accuracy and consistency, and functionality remains identical to the original release. This edition is published so that Simplified Chinese users may use the application without language barriers, and as a tribute to the original author’s commitment to open source.
+This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](https://github.com/sazenlabs/secure-snap). Resources are in `app/src/main/res/values-zh-rCN/`, and functionality matches the original release.
+
+<div align="center">
+
+<img src="assets/jiufang-central-tech.svg" width="132" alt="九方中央科技 emblem">
+
+**Undertaken by**：九方中央科技
+
+**Completed by**：九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight)
+
+**Scope**：365 user-interface strings, translated and reviewed individually
+
+**Purpose**：To make the application accessible to Simplified Chinese users
+
+</div>
+
+The localization was undertaken under the auspices of 九方中央科技, and was carried out jointly by 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight), with due regard to accuracy and consistency. This edition is likewise published as a tribute to the original author’s commitment to open source.
 
 This build is signed with a different key and cannot be installed over the original. Before installing, save any captures you wish to keep to the gallery, uninstall the original, and then install this build. Helper or Shizuku authorization and pairing may need to be set up again.
 
