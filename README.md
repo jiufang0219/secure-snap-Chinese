@@ -205,6 +205,8 @@ Secure Snap 用于保存你自己的信息，例如你自己的账号、票据�
 
 ## 致谢
 
+- 感谢原作者 Sazen Labs 制作 Secure Snap 并将其开源。
+- 感谢九方南宫与九方星耀完成简体中文汉化。
 - RikkaApps 的 [Shizuku](https://github.com/RikkaApps/Shizuku)，用于 shell 级别的截取，也是内置助手的参照模型。
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android)（GPL-3.0-or-later 或 Apache-2.0），配对码部分的参照；以及 [spake2-java](https://github.com/MuntashirAkon/spake2-java)（LGPL-3.0）。
 - [Conscrypt](https://github.com/google/conscrypt)（Apache-2.0）。

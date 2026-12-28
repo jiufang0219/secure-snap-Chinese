@@ -203,6 +203,8 @@ Copyright (C) 2026 Sazen Labs. Secure Snap is free software under the [GNU Gener
 
 ## Credits
 
+- Thanks to the original author, Sazen Labs, for creating Secure Snap and open-sourcing it.
+- Thanks to 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight) for the Simplified Chinese localization.
 - [Shizuku](https://github.com/RikkaApps/Shizuku) by RikkaApps, used for shell-level capture, and the model for the built-in helper.
 - [libadb-android](https://github.com/MuntashirAkon/libadb-android) (GPL-3.0-or-later or Apache-2.0), the reference for the pairing code, and [spake2-java](https://github.com/MuntashirAkon/spake2-java) (LGPL-3.0).
 - [Conscrypt](https://github.com/google/conscrypt) (Apache-2.0).
