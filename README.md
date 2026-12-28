@@ -30,15 +30,19 @@ Secure Snap 是一款安卓应用程序，用于截取受 `FLAG_SECURE` 保护�
 
 <div align="center">
 
-**汉化承担单位**：九方中央科技
-
-**汉化完成人员**：九方南宫、九方星耀
-
-**汉化范围**：界面文字共 365 条，逐条译校
-
-**发布宗旨**：使简体中文用户得以无障碍地使用本应用
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jiufang-central-tech-logo-dark.png">
+  <img src="assets/jiufang-central-tech-logo-light.png" width="380" alt="九方中央科技">
+</picture>
 
 </div>
+
+| 项目 | 内容 |
+| --- | --- |
+| 汉化承担单位 | 九方中央科技 |
+| 汉化完成人员 | 九方南宫、九方星耀 |
+| 汉化范围 | 界面文字共 365 条，逐条译校 |
+| 发布宗旨 | 使简体中文用户得以无障碍地使用本应用 |
 
 本汉化工作由九方中央科技统筹承担，具体由九方南宫、九方星耀共同完成。全篇界面文字均逐条译校，以求表意准确、行文规范，并与原版功能保持一致。本版本之发布，亦为对原作者开源精神之回应与致敬。
 

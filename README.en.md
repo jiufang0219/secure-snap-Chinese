@@ -28,15 +28,19 @@ This repository is a Simplified Chinese localization of [sazenlabs/secure-snap](
 
 <div align="center">
 
-**Undertaken by**：九方中央科技
-
-**Completed by**：九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight)
-
-**Scope**：365 user-interface strings, translated and reviewed individually
-
-**Purpose**：To make the application accessible to Simplified Chinese users
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jiufang-central-tech-logo-dark.png">
+  <img src="assets/jiufang-central-tech-logo-light.png" width="380" alt="九方中央科技">
+</picture>
 
 </div>
+
+| Item | Details |
+| --- | --- |
+| Undertaken by | 九方中央科技 |
+| Completed by | 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight) |
+| Scope | 365 user-interface strings, translated and reviewed individually |
+| Purpose | To make the application accessible to Simplified Chinese users |
 
 The localization was undertaken under the auspices of 九方中央科技, and was carried out jointly by 九方南宫 (J.F South Palace) and 九方星耀 (J.F Starlight), with due regard to accuracy and consistency. This edition is likewise published as a tribute to the original author’s commitment to open source.
 
